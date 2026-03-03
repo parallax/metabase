@@ -63,7 +63,7 @@
     "screenfull": "^3.0.0",
     "stack-source-map": "^1.0.4",
     "tether": "^1.2.0",
-    "underscore": "^1.8.3",
+    "underscore": "^1.13.8",
     "z-index": "0.0.1"
   },
   "devDependencies": {
